@@ -1,0 +1,8 @@
+# Reel production files, not needed to run the galaxy
+post/
+render.mjs
+encode.swift
+soundtrack.mjs
+soundtrack.wav
+node_modules/
+.DS_Store
